@@ -1,0 +1,344 @@
+[ejs.landing]
+updateAvailableTooltip = "Aggiornamento"
+usernamePlaceholder = "Nome Utente"
+usernameEditButton = "Modifica"
+settingsTooltip = "Impostazioni"
+serverStatus = "SERVER"
+serverStatusPlaceholder = "OFFLINE"
+mojangStatus = "STATO DI MOJANG"
+mojangStatusTooltipTitle = "Servizi"
+mojangStatusNETitle = "Non&nbsp;Essenziale"
+newsButton = "NOTIZIA"
+launchButton = "GIOCA"
+launchButtonPlaceholder = "&#8226; Nessun server selezionato"
+launchDetails = "Attendere prego.."
+newsNavigationStatus = "{currentPage} di {totalPages}"
+newsErrorLoadSpan = "Controllo notizie.."
+newsErrorFailedSpan = "Impossibile caricare le notizie"
+newsErrorRetryButton = "Riprova"
+newsErrorNoneSpan = "Nessuna notizia"
+
+[ejs.login]
+loginCancelText = "Annulla"
+loginSubheader = "LOGIN MINECRAFT"
+loginEmailError = "* Valore non valido"
+loginEmailPlaceholder = "EMAIL O NOME UTENTE"
+loginPasswordError = "* Necessario"
+loginPasswordPlaceholder = "PASSWORD"
+loginForgotPasswordLink = "https://minecraft.net/password/forgot/"
+loginForgotPasswordText = "Ha dimenticato la password?"
+loginRememberMeText = "Ricordati di me?"
+loginButtonText = "LOGIN"
+loginNeedAccountLink = "https://minecraft.net/store/minecraft-java-edition/"
+loginNeedAccountText = "Ti serve un account?"
+loginPasswordDisclaimer1 = "La tua password viene inviata direttamente a Mojang e non viene mai memorizzata."
+loginPasswordDisclaimer2 = "{appName} non è affiliato a Mojang AB."
+
+[ejs.loginOptions]
+loginOptionsTitle = "Opzioni di accesso"
+loginWithMicrosoft = "Accedi con Microsoft"
+loginWithMojang = "Accedi con Mojang"
+cancelButton = "Annulla"
+
+[ejs.overlay]
+serverSelectHeader = "Server disponibili"
+serverSelectConfirm = "Seleziona"
+serverSelectCancel = "Annulla"
+accountSelectHeader = "Seleziona un account"
+accountSelectConfirm = "Seleziona"
+accountSelectCancel = "Annulla"
+
+[ejs.settings]
+navHeaderText = "Impostazioni"
+navAccount = "Account"
+navMinecraft = "Minecraft"
+navMods = "Mods"
+navJava = "Java"
+navLauncher = "Launcher"
+navAbout = "Di"
+navUpdates = "Aggiornamenti"
+navDone = "Fatto"
+tabAccountHeaderText = "Impostazioni dell'account"
+tabAccountHeaderDesc = "Aggiungi nuovi account o gestisci quelli esistenti."
+microsoftAccount = "Microsoft"
+addMicrosoftAccount = "+ Aggiungi account Microsoft"
+mojangAccount = "Mojang"
+addMojangAccount = "+ Aggiungi account Mojang"
+minecraftTabHeaderText = "Impostazioni di Minecraft"
+minecraftTabHeaderDesc = "Opzioni relative all'avvio del gioco."
+gameResolutionTitle = "Risoluzione di gioco"
+launchFullscreenTitle = "Avvia a schermo intero."
+autoConnectTitle = "Connettiti automaticamente al server all'avvio."
+launchDetachedTitle = "Avvia il processo di gioco separatamente dal launcher."
+launchDetachedDesc = "Se il gioco non è separato, chiudere il launcher comporterà anche la chiusura del gioco."
+tabModsHeaderText = "Impostazioni mod"
+tabModsHeaderDesc = "Abilita o disabilita le mod."
+switchServerButton = "Switch"
+requiredMods = "Mod richieste"
+optionalMods = "Modifiche opzionali"
+dropinMods = "Modifiche drop-in"
+addMods = "Aggiungi Mods"
+dropinRefreshNote = "(F5 per aggiornare)"
+shaderpacks = "Shaderpacks"
+shaderpackDesc = "Abilita o disabilita gli shader. Tieni presente che gli shader funzioneranno in modo fluido solo su configurazioni hardware potenti. Qui puoi aggiungere pacchetti personalizzati."
+selectShaderpack = "Seleziona Shaderpack"
+tabJavaHeaderText = "Impostazioni Java"
+tabJavaHeaderDesc = "Gestisci la configurazione di Java (avanzata)."
+memoryTitle = "Memoria"
+maxRAM = "RAM massima"
+minRAM = "RAM minima"
+memoryDesc = "La RAM minima consigliata è di 3 gigabyte. Impostare i valori minimo e massimo sullo stesso valore può ridurre i rallentamenti."
+memoryTotalTitle = "Totale"
+memoryAvailableTitle = "Disponibile"
+javaExecutableTitle = "Eseguibile Java"
+javaExecSelDialogTitle = "Seleziona eseguibile Java"
+javaExecSelButtonText = "Scegli file"
+javaExecDesc = "L'eseguibile Java viene convalidato prima dell'avvio del gioco."
+javaPathDesc = "Il percorso dovrebbe terminare con <strong>{pathSuffix}</strong>."
+jvmOptsTitle = "Opzioni JVM aggiuntive"
+jvmOptsDesc = "Opzioni da fornire alla JVM in fase di esecuzione. <em>-Xms</em> e <em>-Xmx</em> non dovrebbe essere incluso."
+launcherTabHeaderText = "Impostazioni del launcher"
+launcherTabHeaderDesc = "Opzioni relative al launcher stesso."
+allowPrereleaseTitle = "Consenti aggiornamenti pre-rilascio."
+allowPrereleaseDesc = "Le versioni preliminari includono nuove funzionalità che potrebbero non essere state completamente testate o integrate.<br>Ciò sarà sempre vero se si utilizza una versione pre-rilascio."
+dataDirectoryTitle = "Directory dei dati"
+selectDataDirectory = "Seleziona la directory dei dati"
+chooseFolder = "Scegli cartella"
+dataDirectoryDesc = "Tutti i file di gioco e le installazioni locali di Java verranno archiviati nella directory dei dati.<br>Gli screenshot e i salvataggi dei mondi vengono archiviati nella cartella dell'istanza relativa alla configurazione del server corrispondente."
+aboutTabHeaderText = "Di"
+aboutTabHeaderDesc = "Visualizza informazioni e note di rilascio per la versione corrente."
+aboutTitle = "{appName}"
+stableRelease = "Versione stabile"
+versionText = "Versione "
+sourceGithub = "Sorgente (SitoWeb)"
+support = "Supporto"
+devToolsConsole = "Console di DevTools"
+releaseNotes = "Note di rilascio"
+changelog = "Changelog"
+noReleaseNotes = "Nessuna nota di rilascio"
+viewReleaseNotes = "Visualizza le note di rilascio su SitoWeb"
+launcherUpdatesHeaderText = "Aggiornamenti del launcher"
+launcherUpdatesHeaderDesc = "Scarica, installa ed esamina gli aggiornamenti per il launcher."
+checkForUpdates = "Verifica gli aggiornamenti"
+whatsNew = "Cosa c'è di nuovo"
+updateReleaseNotes = "Note di rilascio dell'aggiornamento"
+
+[ejs.waiting]
+waitingText = "In attesa di Microsoft.."
+
+[ejs.welcome]
+continueButton = "CONTINUA"
+
+
+[js.discord]
+waiting = "In attesa del client.."
+state = "Server: {shortId}"
+
+[js.index]
+microsoftLoginTitle = "Login Microsoft"
+microsoftLogoutTitle = "Esci da Microsoft"
+
+[js.login]
+login = "LOGIN"
+loggingIn = "ACCESSO IN CORSO"
+success = "SUCCESSO"
+tryAgain = "Riprova"
+
+[js.login.error]
+invalidValue = "* Valore non valido"
+requiredValue = "* Necessario"
+
+[js.login.error.unknown]
+title = "Errore sconosciuto durante l'accesso"
+desc = "Si è verificato un errore sconosciuto. Per i dettagli, consultare la console."
+
+[js.landing.launch]
+pleaseWait = "Attendere prego.."
+failureTitle = "Errore durante l'avvio"
+failureText = "Consulta la console (CTRL + Shift + i) per ulteriori dettagli."
+okay = "Okay"
+
+[js.landing.selectedAccount]
+noAccountSelected = "Nessun account selezionato"
+
+[js.landing.selectedServer]
+noSelection = "Nessun server selezionato"
+loading = "Caricamento.."
+
+[js.landing.serverStatus]
+server = "SERVER"
+offline = "OFFLINE"
+players = "GIOCATORI"
+
+[js.landing.systemScan]
+checking = "Controllo delle informazioni di sistema.."
+noCompatibleJava = "Non compatibile<br>Installazione di Java rilevata"
+installJavaMessage = "Per avviare Minecraft, è necessaria un'installazione di Java a 64 bit. {major}. Volete che ne installiamo una copia?"
+installJava = "Installa Java"
+installJavaManually = "Installa manualmente"
+javaDownloadPrepare = "Preparazione del download di Java.."
+javaDownloadFailureTitle = "Errore durante il download di Java"
+javaDownloadFailureText = "Consulta la console (CTRL + Shift + i) per ulteriori dettagli."
+javaRequired = "È richiesto Java<br>Lancia"
+javaRequiredMessage = 'A valid x64 installation of Java {major} is required to launch.<br><br>Please refer to our <a href="https://discord.razorbot.net">Java Management Guide</a> for instructions on how to manually install Java.'
+javaRequiredDismiss = "Capisco"
+javaRequiredCancel = "Torna indietro"
+
+[js.landing.downloadJava]
+findJdkFailure = "Impossibile trovare una distribuzione di OpenJDK."
+javaDownloadCorruptedError = "Il JDK scaricato presenta un hash errato; il file potrebbe essere danneggiato."
+extractingJava = "Estrazione di Java"
+javaInstalled = "Java installato!"
+
+[js.landing.dlAsync]
+loadingServerInfo = "Caricamento delle informazioni sul server.."
+fatalError = "Errore fatale"
+unableToLoadDistributionIndex = "Impossibile caricare una copia dell'indice di distribuzione. Per ulteriori dettagli, consultare la console (CTRL + Shift + i)."
+pleaseWait = "Attendere prego.."
+errorDuringLaunchTitle = "Errore durante l'avvio"
+seeConsoleForDetails = "Consulta la console (CTRL + Shift + i) per ulteriori dettagli."
+validatingFileIntegrity = "Convalida dell'integrità dei file.."
+errorDuringFileVerificationTitle = "Errore durante la verifica del file"
+downloadingFiles = "Download dei file in corso.."
+errorDuringFileDownloadTitle = "Errore durante il download del file"
+preparingToLaunch = "Preparativi per il lancio.."
+launchingGame = "Avvio del gioco.."
+launchWrapperNotDownloaded = "Il file principale, LaunchWrapper, non è stato scaricato correttamente. Di conseguenza, il gioco non può avviarsi.<br><br>Per risolvere questo problema, disattiva temporaneamente il tuo software antivirus e avvia nuovamente il gioco.<br><br>Se hai tempo, per favore <a href=\"https://www.omegamc.it\">segnala un problema</a> e fateci sapere quale software antivirus utilizzate. Li contatteremo e cercheremo di risolvere la situazione."
+doneEnjoyServer = "Fatto. Goditi il ​​server!"
+checkConsoleForDetails = "Controlla la console (CTRL + Shift + i) per ulteriori dettagli."
+
+[js.landing.news]
+checking = "Controllo notizie"
+
+[js.landing.discord]
+loading = "Caricamento gioco.."
+joining = "In navigazione verso OmegaMC!"
+joined = "Esplorando il regno!"
+
+[js.overlay]
+dismiss = "Congedare"
+
+[js.settings.fileSelectors]
+executables = "Eseguibili"
+allFiles = "Tutti i file"
+
+[js.settings.mstfLogin]
+errorTitle = "Qualcosa è andato storto"
+errorMessage = "Autenticazione Microsoft non riuscita. Riprova."
+okButton = "OK"
+
+[js.settings.mstfLogout]
+errorTitle = "Qualcosa è andato storto"
+errorMessage = "Disconnessione da Microsoft non riuscita. Riprova."
+okButton = "OK"
+
+[js.settings.authAccountSelect]
+selectButton = "Seleziona account"
+selectedButton = "Account selezionato &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "Avvertimento<br>Questo è il tuo ultimo account"
+lastAccountWarningMessage = "Per utilizzare il launcher, devi aver effettuato l'accesso ad almeno un account. In seguito, dovrai eseguire nuovamente l'accesso.<br><br>Sei sicuro di volerti disconnettere?"
+confirmButton = "Sono sicuro che"
+cancelButton = "Annulla"
+
+[js.settings.authAccountPopulate]
+username = "Nome utente"
+uuid = "UUID"
+selectAccount = "Seleziona account"
+selectedAccount = "Seleziona account ✓"
+logout = "Esci"
+
+[js.settings.dropinMods]
+removeButton = "Rimosso"
+deleteFailedTitle = "Eliminazione non riuscita<br>Drop-in Mod {fullName}"
+deleteFailedMessage = "Assicurati che il file non sia in uso e riprova."
+failedToggleTitle = "Impossibile commutare<br>Una o più modifiche drop-in"
+okButton = "Okay"
+
+[js.settings.serverListing]
+mainServer = "Server principale"
+
+[js.settings.java]
+selectedJava = "Selezionato: Java {version} ({vendor})"
+invalidSelection = "Selezione non valida"
+requiresJava = "Richiede Java {major} x64."
+availableOptions = "Opzioni disponibili per Java {major} (HotSpot VM)"
+
+[js.settings.about]
+preReleaseTitle = "Pre-release"
+stableReleaseTitle = "Versione stabile"
+releaseNotesFailed = "Impossibile caricare le note di rilascio."
+
+[js.settings.updates]
+newReleaseTitle = "Nuova versione disponibile"
+newPreReleaseTitle = "Nuova pre-release disponibile"
+downloadingButton = "Download in corso.."
+downloadButton = 'Download from Font<span style="font-size: 10px;color: gray;text-shadow: none !important;">Close the launcher and run the dmg to update.</span>'
+latestVersionTitle = "Stai utilizzando la versione più recente"
+checkForUpdatesButton = "Verifica gli aggiornamenti"
+checkingForUpdatesButton = "Ricerca di aggiornamenti.."
+
+[js.settings.msftLogin]
+errorTitle = "Accesso a Microsoft non riuscito"
+errorMessage = "Non è stato possibile autenticare il tuo account Microsoft. Riprova."
+okButton = "OK"
+
+[js.uibinder.startup]
+fatalErrorTitle = "Errore irreversibile: impossibile caricare l'indice di distribuzione"
+fatalErrorMessage = "Non è stato possibile stabilire una connessione ai nostri server per scaricare l'indice di distribuzione. Non erano disponibili copie locali da caricare. <br><br>L'indice di distribuzione è un file fondamentale che fornisce le informazioni più recenti sul server. Senza di esso, il launcher non è in grado di avviarsi. Assicurati di avere una connessione a Internet e riavvia l'applicazione."
+closeButton = "Chiudi"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "Aggiornamento dell'accesso non riuscito"
+failedMessage = "Non siamo riusciti ad aggiornare l'accesso per <strong>{account}</strong>. Seleziona un altro account o effettua nuovamente l'accesso."
+failedMessageSelectAnotherAccount = "Non siamo riusciti ad aggiornare l'accesso per <strong>{account}</strong>. Effettua nuovamente l'accesso."
+loginButton = "Login"
+selectAnotherAccountButton = "Seleziona un altro account"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "Ricerca di aggiornamenti..."
+installNowButton = "Installa Ora"
+checkForUpdatesButton = "Verifica gli aggiornamenti"
+
+[js.auth.microsoft.error]
+noProfileTitle = "Errore durante l'accesso:<br>Profilo non configurato"
+noProfileDesc = "Il tuo account Microsoft non ha ancora un profilo Minecraft configurato. Se hai acquistato il gioco di recente o lo hai riscattato tramite Xbox Game Pass, devi configurare il tuo profilo su <a href=\"https://minecraft.net/\">Minecraft.net</a>.<br><br>Se non hai ancora acquistato il gioco, puoi farlo anche su <a href=\"https://minecraft.net/\">Minecraft.net</a>."
+noXboxAccountTitle = "Errore durante l'accesso:<br>Nessun account Xbox"
+noXboxAccountDesc = "Al tuo account Microsoft non è associato alcun account Xbox."
+xblBannedTitle = "Errore durante l'accesso:<br>Xbox Live non disponibile"
+xblBannedDesc = "Il tuo account Microsoft proviene da un Paese in cui Xbox Live non è disponibile o è vietato."
+under18Title = "Errore durante l'accesso:<br>È richiesta l'approvazione dei genitori"
+under18Desc = "Gli account di utenti di età inferiore ai 18 anni devono essere aggiunti a un gruppo Famiglia da un adulto."
+unknownTitle = "Errore sconosciuto durante l'accesso"
+unknownDesc = "Si è verificato un errore sconosciuto. Per i dettagli, consultare la console."
+
+[js.auth.mojang.error]
+methodNotAllowedTitle = "Internal Error:<br>Method Not Allowed"
+methodNotAllowedDesc = "Method not allowed. Please report this error."
+notFoundTitle = "Internal Error:<br>Not Found"
+notFoundDesc = "The authentication endpoint was not found. Please report this issue."
+accountMigratedTitle = "Errore durante l'accesso:<br>Account Migrated"
+accountMigratedDesc = "You've attempted to login with a migrated account. Try again using the account email as the username."
+invalidCredentialsTitle = "Errore durante l'accesso:<br>Invalid Credentials"
+invalidCredentialsDesc = "The email or password you've entered is incorrect. Please try again."
+tooManyAttemptsTitle = "Errore durante l'accesso:<br>Too Many Attempts"
+tooManyAttemptsDesc = "There have been too many login attempts with this account recently. Please try again later."
+invalidTokenTitle = "Errore durante l'accesso:<br>Invalid Token"
+invalidTokenDesc = "The provided access token is invalid."
+tokenHasProfileTitle = "Errore durante l'accesso:<br>Token Has Profile"
+tokenHasProfileDesc = "Access token already has a profile assigned. Selecting profiles is not implemented yet."
+credentialsMissingTitle = "Errore durante l'accesso:<br>Credentials Missing"
+credentialsMissingDesc = "Username/password was not submitted or password is less than 3 characters."
+invalidSaltVersionTitle = "Errore durante l'accesso:<br>Invalid Salt Version"
+invalidSaltVersionDesc = "Invalid salt version."
+unsupportedMediaTypeTitle = "Internal Error:<br>Unsupported Media Type"
+unsupportedMediaTypeDesc = "Unsupported media type. Please report this error."
+accountGoneTitle = "Errore durante l'accesso:<br>Account Migrated"
+accountGoneDesc = "Account has been migrated to a Microsoft account. Please log in with Microsoft."
+unreachableTitle = "Errore durante l'accesso:<br>Unreachable"
+unreachableDesc = "Unable to reach the authentication servers. Ensure that they are online and you are connected to the internet."
+gameNotPurchasedTitle = "Errore durante l'accesso:<br>Game Not Purchased"
+gameNotPurchasedDesc = "The account you are trying to login with has not purchased a copy of Minecraft. You may purchase a copy on <a href=\"https://minecraft.net/\">Minecraft.net</a>"
+unknownErrorTitle = "Errore sconosciuto durante l'accesso"
+unknownErrorDesc = "Si è verificato un errore sconosciuto. Per i dettagli, consultare la console."
