@@ -3023,7 +3023,7 @@ input:checked + .toggleSwitchSlider:before {
     text-align: right;
     -webkit-user-select: initial;
     border: 2px solid #fff;
-    border-radius: 3px;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
